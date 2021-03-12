@@ -1,5 +1,3 @@
-## Organization of a Synth Modes cheat sheet
-
 The SynthModes iOS app does a much better job of displaying the hierarchy of a cheat sheet than the web site:
 
 (insert image of SynthModes app on module index)
